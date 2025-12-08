@@ -14,7 +14,7 @@
 
 ### 1. Requirements
 1. From HACS thomasloven/lovelace-card-mod
-2. From HACS PiotrMachowski/lovelace-html-card
+2. From HACS PiotrMachowski/lovelace-html-card (if you want bonfire video)
 
 ### 2. Install via HACS  
 1. Add Repo to HACS
